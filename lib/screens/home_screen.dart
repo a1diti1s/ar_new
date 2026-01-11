@@ -136,7 +136,7 @@ class _HomeScreenState extends State<HomeScreen> {
             child: _filteredItems.isEmpty
                 ? const Center(child: Text('No furniture found'))
                 : GridView.builder(
-                    padding: const EdgeInsets.all(16),
+                    padding: const EdgeInsets.all(10),
                     gridDelegate:
                         const SliverGridDelegateWithFixedCrossAxisCount(
                       crossAxisCount: 2,
